@@ -1,0 +1,55 @@
+{
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "description": "{{PROJECT_DESCRIPTION}}",
+    "created": "{{TIMESTAMP}}",
+    "github_repo": "{{GITHUB_REPO_URL}}",
+    "author": "{{AUTHOR_NAME}}"
+  },
+  "preferences": {
+    "writing_style": "clear and concise",
+    "tone": "professional yet approachable",
+    "target_audience": "general",
+    "document_types": ["articles", "notes", "planning", "research"],
+    "iteration_depth": 3,
+    "auto_commit": true,
+    "commit_frequency": "after_each_iteration"
+  },
+  "accessibility": {
+    "adhd_mode": true,
+    "autism_friendly": true,
+    "features": {
+      "visual_organization": true,
+      "progress_tracking": true,
+      "context_preservation": true,
+      "chunked_interactions": true,
+      "flexible_pacing": true,
+      "non_linear_capture": true
+    }
+  },
+  "organization": {
+    "use_timestamps": true,
+    "archive_old_drafts": true,
+    "maintain_versions": true,
+    "max_file_length": 2000,
+    "max_code_snippet_lines": 400
+  },
+  "git_settings": {
+    "branch_naming": {
+      "draft_prefix": "draft-",
+      "brainstorm_prefix": "brainstorm-",
+      "publish_branch": "main"
+    },
+    "commit_messages": {
+      "style": "conventional",
+      "include_timestamp": true,
+      "detailed": true
+    }
+  },
+  "claude_md": {
+    "auto_update": true,
+    "include_session_notes": true,
+    "track_decisions": true,
+    "maintain_context_chain": true
+  }
+}
